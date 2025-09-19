@@ -1,0 +1,3 @@
+#!/bin/bash
+echo 'Listing documents...'
+ls -l ../../home/user/documents
